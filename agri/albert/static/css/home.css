@@ -1,0 +1,20 @@
+body {
+    height: 100vh;
+    margin: 0;
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+                url("../images/agri.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+h1 {
+    color: white;
+    text-align: center;
+    padding-top: 200px;
+}
+
+p {
+    color: white;
+    text-align: center;
+}

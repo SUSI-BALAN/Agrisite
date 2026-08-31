@@ -1,0 +1,15 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block title %}Home{% endblock %}
+{% block content %}
+<section class="hero" style="--hero-image: url('{% static 'images/agri.jpg' %}')">
+    <div class="hero-overlay"></div>
+    <div class="container hero-content"><p class="eyebrow light">Grow with confidence</p><h1>Better decisions.<br><em>Stronger harvests.</em></h1><p class="hero-copy">Practical agricultural expertise, modern equipment guidance, and sustainable solutions shaped around your land.</p><div class="button-row"><a class="button button-primary" href="{% url 'services' %}">Explore our services <span aria-hidden="true">→</span></a><a class="button button-ghost" href="{% url 'contact' %}">Speak with an advisor</a></div></div>
+    <div class="hero-proof" aria-label="Our strengths"><div><strong>Field-first</strong><span>practical advice</span></div><div><strong>Modern</strong><span>farming solutions</span></div><div><strong>Sustainable</strong><span>long-term growth</span></div></div>
+</section>
+<section class="section intro-section">
+    <div class="container split-heading"><div><p class="eyebrow">What we do</p><h2>Knowledge that works<br>in the real world.</h2></div><div><p class="lead">From preparing your soil to making every drop of water count, we help turn farm challenges into clear next steps.</p><a class="text-link" href="{% url 'about' %}">Discover our approach <span aria-hidden="true">→</span></a></div></div>
+    <div class="container feature-grid"><article class="feature-card"><span class="feature-number">01</span><h3>Soil &amp; crop planning</h3><p>Build a healthier foundation with crop-specific soil preparation and conditioning guidance.</p></article><article class="feature-card featured"><span class="feature-number">02</span><h3>Water efficiency</h3><p>Plan irrigation systems that protect resources while supporting dependable crop growth.</p></article><article class="feature-card"><span class="feature-number">03</span><h3>Machinery support</h3><p>Choose practical equipment and service options for the work your farm actually needs.</p></article></div>
+</section>
+<section class="statement-section"><div class="container statement-grid"><p class="eyebrow light">Our promise</p><blockquote>Good farming starts with listening—to the land, the season, and the people who know them best.</blockquote><a class="circle-link" href="{% url 'contact' %}" aria-label="Start a conversation">Start<br>a conversation <span aria-hidden="true">↗</span></a></div></section>
+{% endblock %}

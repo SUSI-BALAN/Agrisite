@@ -1,0 +1,50 @@
+body {
+  background-image: url("alt.jpg");
+  background-size: cover;
+  background-position: center;
+}
+.services {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.services h1 {
+    font-size: 36px;
+    margin-bottom: 40px;
+    color: #333;
+}
+
+.service-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+.service-box {
+    background: #ffffff;
+    padding: 25px;
+    width: 260px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.service-box:hover {
+    transform: translateY(-10px);
+    background: #007bff;
+    color: #fff;
+}
+
+.service-box h2 {
+    margin-bottom: 10px;
+}
+
+.service-box p {
+    font-size: 14px;
+    color: #555;
+}
+
+.service-box:hover p {
+    color: #fff;
+}
